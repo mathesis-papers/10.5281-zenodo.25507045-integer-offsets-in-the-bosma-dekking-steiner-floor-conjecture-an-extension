@@ -5,13 +5,15 @@
 We extend Zixuan He's proof (4 December 2026, DataCite description for doi:10.5281/zenodo.24807397) of the Bosma–Dekking–Steiner floor conjecture (Integers 18A, A4, §5, p. 8, final paragraph) from partial denominators un−1 to un+v by a quadratic norm estimate. For integers u ≥ 1 and v ≥ −u, the positive tails with numerators n² have the Beatty floors proposed by Fokkink and Joshi at every index exactly when v ≤ 0. For integers v ≥ 1 the first floor already fails. We also extend the lower Wythoff formula of Fokkink and Joshi to every metallic mean.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25507046](https://doi.org/10.5281/zenodo.25507046)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25507045](https://doi.org/10.5281/zenodo.25507045)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [bosma-dekking-steiner-conjecture-20](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bosma-dekking-steiner-conjecture-20?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/bosma-dekking-steiner-conjecture-20?version=1
+Haobo Ma, Wenlin Zhang (2026). Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof. Mathesis, version 1. https://doi.org/10.5281/zenodo.25507046
 
 ## Statement progress
 

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66896,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b959cf9e0d28931bb107f52d6df33bef78142b9b3b2448e94231a26c54b84e54",
+      "sha256": "b959cf9e0d28931bb107f52d6df33bef78142b9b3b2448e94231a26c54b84e54"
+    },
+    "source": {
+      "bytes": 7490,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "225d3c618a8713d96122a9a38924ee930423f90d52412c2e6a776b3c80742757",
+      "sha256": "225d3c618a8713d96122a9a38924ee930423f90d52412c2e6a776b3c80742757"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Zixuan He's proof (4 December 2026, DataCite description for doi:10.5281/zenodo.24807397) of the Bosma–Dekking–Steiner floor conjecture (Integers 18A, A4, §5, p. 8, final paragraph) from partial denominators un−1 to un+v by a quadratic norm estimate. For integers u ≥ 1 and v ≥ −u, the positive tails with numerators n² have the Beatty floors proposed by Fokkink and Joshi at every index exactly when v ≤ 0. For integers v ≥ 1 the first floor already fails. We also extend the lower Wythoff formula of Fokkink and Joshi to every metallic mean.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "dd1a29b7377d3058d0736069dd1a604b28d1a6a5",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66896,
+      "sha256": "b959cf9e0d28931bb107f52d6df33bef78142b9b3b2448e94231a26c54b84e54",
+      "url": "/api/v1/collected-papers/bosma-dekking-steiner-conjecture-20/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T22:51:07.557763386Z",
+    "record": "bosma-dekking-steiner-conjecture-20",
+    "repository_name": "10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension",
+    "source": {
+      "bytes": 7490,
+      "sha256": "225d3c618a8713d96122a9a38924ee930423f90d52412c2e6a776b3c80742757",
+      "url": "/api/v1/collected-papers/bosma-dekking-steiner-conjecture-20/files/source?version=1"
+    },
+    "title": "Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T22:51:07.557763386Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "bosma-dekking-steiner-conjecture-20"
+  }
+}

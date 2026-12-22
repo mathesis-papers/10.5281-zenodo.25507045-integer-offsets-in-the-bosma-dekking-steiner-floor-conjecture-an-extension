@@ -1,0 +1,249 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Integer offsets in the Bosma--Dekking--Steiner floor conjecture: An extension of Zixuan He's proof},
+  pdfauthor={Haobo Ma and Wenlin Zhang},
+  pdfsubject={Bosma--Dekking--Steiner's conjecture (CC BY 4.0)}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Integer offsets in the Bosma--Dekking--Steiner\\
+floor conjecture\\ \large An extension of Zixuan He's proof}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend Zixuan He's proof \cite[description, 4 December 2026]{He} of
+the floor conjecture of Bosma, Dekking and Steiner \cite[\S5, p.~8, final
+paragraph]{BDS} from partial denominators $un-1$ to $un+v$ by a quadratic
+norm estimate. For integers $u\ge1$ and $v\ge-u$, the positive tails with
+numerators $n^2$ have the Beatty floors proposed by Fokkink and Joshi at
+every index exactly when $v\le0$. For integers $v\ge1$ the first floor already fails.
+We also extend the lower Wythoff formula of Fokkink and Joshi to every metallic mean.
+\end{abstract}
+
+\section{Which offsets preserve the floors?}
+A tail can lie within $O(1/n)$ of an affine function and still cross an
+integer. Which integer offsets $v\ge-u$ in the partial denominators $un+v$
+prevent such a crossing? We show that exactly the nonpositive ones do.
+
+For positive integers $h,n$, let $\alpha=(h+\sqrt{h^2+4})/2$,
+$c_0=(1+\alpha)/(2\alpha-h)$ and let $r_n=hn-1+n^2/r_{n+1}$ be the
+positive tails. Writing $c$ for $c_0$, Bosma, Dekking and Steiner
+\cite[\S5, p.~8]{BDS} report that ``computer simulations suggest that
+(for any $h$) we always have $\lfloor\alpha n-c\rfloor=\lfloor r_n\rfloor$.''
+Fokkink and Joshi state this as Conjecture~20
+\cite[arXiv v4, \S4, p.~18]{FJ}. Zixuan He \cite{He} proved Conjecture~20
+by combining the tail bound of Bosma, Dekking and Steiner
+\cite[Lemma~3, p.~5]{BDS} with a quadratic norm congruence.
+We keep the offset in the norm and bound both factors at a possible crossing.
+
+Fokkink and Joshi \cite[arXiv v4, \S4, p.~19, after (14)]{FJ}
+predict that ``the rounded down tails of the continued fraction give the
+Beatty sequence with slope $\alpha$ and offset $\beta$'' when
+$s_n=\alpha n+\beta+O(1/n)$. Their line is $L_n$ below.
+
+\begin{theorem}\label{main}
+Let $u\ge1$ be an integer and $v\ge-u$ a real number. Set
+\[
+ D=\sqrt{u^2+4},\quad a=(u+D)/2,\quad b=1/a,\quad c=(a+v)/D.
+\]
+Thus $a-b=u$, $a+b=D$ and $c>0$. For $n\ge1$ put
+\[
+ B_n=un+v,\qquad
+ L_n=an+\frac{va^2-a}{a^2+1}=a(n-1+c)=B_n+b(n-c).
+\]
+There is a unique positive sequence satisfying
+\[
+ s_n=B_n+\frac{n^2}{s_{n+1}}\qquad(n\ge1).
+\]
+It satisfies $0<s_n-L_n\le c^2/[a(n+c)]$. For integers $k\ge0$ let
+$O_{n,k}$ be obtained by starting at $B_{n+k}$ and applying the recurrence
+backwards $k$ times. These ordinary truncations satisfy
+\begin{equation}\label{err}
+ |O_{n,k}-s_n|\le (ua)^{-k}(n+k)/u .
+\end{equation}
+For integral $v$,
+\[
+ \lfloor s_n\rfloor=\left\lfloor an+\frac{va^2-a}{a^2+1}\right\rfloor
+ \quad\text{for every } n\ge1
+ \qquad\Longleftrightarrow\qquad -u\le v\le0 .
+\]
+In this range, for each fixed $n$ the truncations eventually have floor
+$\lfloor L_n\rfloor$. For integers $v\ge1$ the identity fails at $n=1$.
+\end{theorem}
+
+\section{Bounding the tails}
+Put $T_n(y)=B_n+n^2/y$ for $y>0$, $E_n=c^2/[a(n+c)]$ and
+$I_n=[L_n,L_n+E_n]$. Since $L_{n+1}=a(n+c)$, subtraction gives
+\begin{equation}\label{map}
+ T_n(L_{n+1}+t)-L_n=\frac{c^2-b(n-c)t}{a(n+c)+t}.
+\end{equation}
+For $0\le t\le E_{n+1}$ the numerator is positive. Indeed, if $n>c$,
+then $b(n-c)t\le c^2 b^2(n-c)/(n+1+c)<c^2$.
+The right side decreases with $t$ and equals $E_n$ at zero.
+Thus $T_n(I_{n+1})\subset(L_n,L_n+E_n]$.
+
+For $y\ge an$ and $z\ge un$, we have
+\[
+ |T_n(y)-T_n(z)|=\frac{n^2}{yz}|y-z|\le q|y-z|,
+ \qquad q=1/(ua)<1 .
+\]
+Start at $m=n+k$ with $L_m$ and iterate backwards to $n$, obtaining
+$A_{n,k}$ (no steps if $k=0$). A longer such iteration reaches $m$
+inside $I_m$. Both paths stay in the intervals, whose lower endpoints
+at step $j+1$ exceed $aj$. Their values at $n$ differ by at most $q^k E_m$.
+This Cauchy estimate gives a limit $s_n\in I_n$. Continuity gives the
+recurrence and \eqref{map} gives strictness at $L_n$.
+
+Any positive solution $r$ satisfies $B_j<r_j\le B_j+j/u$ since
+$r_{j+1}>B_{j+1}\ge uj$. Thus $|r_m-s_m|\le m/u$.
+Backward comparison with $s$ gives
+$|s_n-r_n|\le q^k m/u\to0$. The same comparison starting with $B_m$
+gives \eqref{err}, since ordinary intermediate values are at least
+their respective $B_j$. When $B_1=0$, it can occur as a terminal
+value only at depth zero from $n=1$, where there is no division.
+
+\section{The arithmetic separation}
+Suppose $v$ is integral and $-u\le v\le0$, so $0<c\le a/D<1$.
+Write $M=\lfloor L_n\rfloor+1$, $h=M-B_n$ and
+\[
+ R=a(M-L_n)=ah-n+c,\qquad S=bh+n-1+c .
+\]
+Here $h$ is a positive integer, since $L_n>B_n$. Both factors are
+positive. Using $Dc-a=v$ gives
+\[
+ RS=h^2+uhn+vh-n(n-1)-c(1-c)\ \ge\ 1-c(1-c).
+\]
+Indeed, the integer preceding $-c(1-c)$ must be positive.
+If $M-L_n\le E_n$, then $R\le c^2/(n+c)<c$. Consequently
+$h=b(n-c+R)<bn$, and $S<(1+b^2)n$. Thus
+\[
+ RS<c^2(1+b^2)<1-c(1-c),
+\]
+where the last inequality follows from
+$c+b^2c^2\le a/D+1/D^2<1$ since $bD=1+b^2$.
+This contradiction puts $s_n$ strictly between $\lfloor L_n\rfloor$
+and $M$. Equation~\eqref{err} now gives eventual agreement.
+
+For integer $v\ge1$ we have $c>1$ because $b<1$. Hence
+$L_1=B_1+b(1-c)<B_1<s_1$, with $B_1$ integral. This proves
+Theorem~\ref{main}. For instance, at $(u,v)=(2,1)$ we have
+$L_1=1+\sqrt2+1/2$ and $3<s_1\le3+1/2$, giving floors $2$ and $3$.
+
+\begin{corollary}[Bosma--Dekking--Steiner floor formula, first proved by He \cite{He}]
+For an integer $u\ge1$, let $D=\sqrt{u^2+4}$ and $a=(u+D)/2$.
+The unique positive forward orbit $(s_n)_{n\ge1}$ defined by
+$s_{n+1}=n^2/(s_n-un+1)$ satisfies
+$\lfloor s_n\rfloor=\lfloor an-(a+1)/D\rfloor$ for every $n\ge1$.
+\end{corollary}
+\begin{proof}[Alternative proof]
+The positive forward and backward recurrences are equivalent by
+multiplication. Take $v=-1$ in Theorem~\ref{main} and use
+$a^2+1=aD$ to reduce the offset of $L_n$ to $-(a+1)/D$.
+\end{proof}
+
+\section{An offset giving zero intercept}
+\begin{corollary}\label{wyth}
+Let $u\ge1$ be an integer, $D=\sqrt{u^2+4}$, $a=(u+D)/2$ and $b=1/a$.
+The positive tails $s_n=un+b+n^2/s_{n+1}$ satisfy
+$\lfloor s_n\rfloor=\lfloor an\rfloor$ for every $n\ge1$.
+For $u\ge2$ one has $1/[D(n+1)]\le s_n-an\le 1/(Dn+1/2)$.
+\end{corollary}
+\begin{proof}
+Here $c=1$. For $u=1$ this is the lower Wythoff theorem of Fokkink
+and Joshi \cite[arXiv v4, \S4, pp.~20--24, Theorem~24]{FJ}.
+Suppose $u\ge2$, so
+$a-3b=u-2b>1/2$. Put
+\[
+ J_n=[1/(D(n+1)),1/(Dn+1/2)],\qquad
+ F_n(t)=\frac{1-b(n-1)t}{a(n+1)+t}.
+\]
+This is the decreasing error map in \eqref{map}. For $t\in J_{n+1}$,
+\[
+ [1+b(n-1)D(n+1)]t\le b(n-1)+1/[D(n+1)]<b(n+1)
+\]
+since $bD>1$. This gives $F_n(t)>1/[D(n+1)]$. Also
+\[
+ [1+b(n-1)(Dn+1/2)]t
+ \ge \frac{b(n-1)n}{n+2}>b(n-3)>bn+1/2-a,
+\]
+giving $F_n(t)<1/(Dn+1/2)$. Hence $F_n(J_{n+1})\subset J_n$.
+Iterations starting at $am+t$ with $t\in J_m$ converge at index $n$
+to $s_n$ by the contraction estimate, since both paths at $j+1$
+are at least $aj$ and the initial difference is bounded by $1+E_m$.
+Thus $s_n-an\in J_n$.
+
+For $M=\lfloor an\rfloor+1$ the positive product
+$(M-an)(M+bn)=M^2-unM-n^2$ is integral. If $M\le s_n$, then
+$M-an\le1/(Dn+1/2)<1/2$, so $M+bn<Dn+1/2$. The product would be
+less than one, a contradiction.
+\end{proof}
+
+\section{Scope of the proofs}
+The two Lean declarations below are at the same revision of
+\par\noindent{\small\nolinkurl{the-omega-institute/trureturing@dd1a29b7377d3058d0736069dd1a604b28d1a6a5}}\par
+\medskip
+\noindent For $v=-1$, the first proves uniqueness of the positive initial value,
+the floor formula, convergence of ordinary truncations and eventual floor agreement.
+\par\noindent{\small
+\href{https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean}{\nolinkurl{D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean}}\\
+\nolinkurl{D5.S1.Recurrence.Asymptotic.BosmaConjecture20.conjecture20}}\par
+\medskip
+\noindent The second disproves the unrestricted prediction using $(2,1)$
+with an $O(1/n)$ error.
+\par\noindent{\small
+\href{https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/ContinuedFractionTailBeattyRefutation.lean}{\nolinkurl{D5/S1/Recurrence/ContinuedFractionTailBeattyRefutation.lean}}\\
+\nolinkurl{D5.S1.Recurrence.ContinuedFractionTailBeattyRefutation.result}}\par
+\medskip
+\noindent The general bounds, classification and extension in
+Corollary~\ref{wyth} have written proofs. Exact rational enclosures
+and truncations at depths 48 and 49 corroborate the formula for
+$1\le u\le16$, $-u\le v\le0$ integral and $1\le n\le128$.
+
+Nearest integers give a different problem. For $v=-1$ the original
+authors prove the nearest-integer identity at $u=2$ and give the
+values $220$ for $L_{137}$ and $221$ for $s_{137}$ after rounding
+at $u=1$ \cite[Theorem~1 and p.~8]{BDS}.
+
+\begin{thebibliography}{9}
+\bibitem[BDS]{BDS} W. Bosma, F. M. Dekking and W. Steiner,
+\emph{A remarkable integer sequence related to $\pi$ and $\sqrt{2}$},
+Integers \textbf{18A} (2018), A4.
+\url{https://math.colgate.edu/~integers/sjs4/sjs4.pdf}.
+
+\bibitem[FJ]{FJ} R. Fokkink and G. Joshi,
+\emph{On Cloitre's hiccup sequences}, Ramanujan J. \textbf{69} (2026), 40.
+\href{https://doi.org/10.1007/s11139-025-01305-1}{DOI: 10.1007/s11139-025-01305-1}.
+Preprint (2025),
+\url{https://arxiv.org/abs/2507.16956v4}.
+
+\bibitem[He]{He} Z. He, \emph{The metallic-mean Beatty floors of the positive
+continued-fraction tails}, 4 December 2026.
+\href{https://api.datacite.org/dois/10.5281/zenodo.24807397}{DataCite description,
+doi:10.5281/zenodo.24807397}, quadratic norm and tail enclosure.
+The versioned Zenodo deposit was removed on 18 December 2026.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
+

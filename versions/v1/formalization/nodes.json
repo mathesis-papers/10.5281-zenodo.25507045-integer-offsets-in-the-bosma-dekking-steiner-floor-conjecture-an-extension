@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:bosma-dekking-steiner-conjecture-20:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "dd1a29b7377d3058d0736069dd1a604b28d1a6a5",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean"
+      },
+      "lineage": "collected:bosma-dekking-steiner-conjecture-20:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bosma-dekking-steiner-conjecture-20",
+      "scope": "in_scope",
+      "statement": "Let $u\\ge1$ be an integer and $v\\ge-u$ a real number. Set\n\\[\n D=\\sqrt{u^2+4},\\quad a=(u+D)/2,\\quad b=1/a,\\quad c=(a+v)/D.\n\\]\nThus $a-b=u$, $a+b=D$ and $c>0$. For $n\\ge1$ put\n\\[\n B_n=un+v,\\qquad\n L_n=an+\\frac{va^2-a}{a^2+1}=a(n-1+c)=B_n+b(n-c).\n\\]\nThere is a unique positive sequence satisfying\n\\[\n s_n=B_n+\\frac{n^2}{s_{n+1}}\\qquad(n\\ge1).\n\\]\nIt satisfies $0<s_n-L_n\\le c^2/[a(n+c)]$. For integers $k\\ge0$ let\n$O_{n,k}$ be obtained by starting at $B_{n+k}$ and applying the recurrence\nbackwards $k$ times. These ordinary truncations satisfy\n\\begin{equation}\n |O_{n,k}-s_n|\\le (ua)^{-k}(n+k)/u .\n\\end{equation}\nFor integral $v$,\n\\[\n \\lfloor s_n\\rfloor=\\left\\lfloor an+\\frac{va^2-a}{a^2+1}\\right\\rfloor\n \\quad\\text{for every } n\\ge1\n \\qquad\\Longleftrightarrow\\qquad -u\\le v\\le0 .\n\\]\nIn this range, for each fixed $n$ the truncations eventually have floor\n$\\lfloor L_n\\rfloor$. For integers $v\\ge1$ the identity fails at $n=1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof",
+      "toolchain": null,
+      "version": 1,
+      "work": "bosma-dekking-steiner-conjecture-20"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:bosma-dekking-steiner-conjecture-20:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dd1a29b7377d3058d0736069dd1a604b28d1a6a5",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean"
+      },
+      "lineage": "collected:bosma-dekking-steiner-conjecture-20:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bosma-dekking-steiner-conjecture-20",
+      "scope": "in_scope",
+      "statement": "For an integer $u\\ge1$, let $D=\\sqrt{u^2+4}$ and $a=(u+D)/2$.\nThe unique positive forward orbit $(s_n)_{n\\ge1}$ defined by\n$s_{n+1}=n^2/(s_n-un+1)$ satisfies\n$\\lfloor s_n\\rfloor=\\lfloor an-(a+1)/D\\rfloor$ for every $n\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof",
+      "toolchain": null,
+      "version": 1,
+      "work": "bosma-dekking-steiner-conjecture-20"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:bosma-dekking-steiner-conjecture-20:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dd1a29b7377d3058d0736069dd1a604b28d1a6a5",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean"
+      },
+      "lineage": "collected:bosma-dekking-steiner-conjecture-20:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bosma-dekking-steiner-conjecture-20",
+      "scope": "in_scope",
+      "statement": "Let $u\\ge1$ be an integer, $D=\\sqrt{u^2+4}$, $a=(u+D)/2$ and $b=1/a$.\nThe positive tails $s_n=un+b+n^2/s_{n+1}$ satisfy\n$\\lfloor s_n\\rfloor=\\lfloor an\\rfloor$ for every $n\\ge1$.\nFor $u\\ge2$ one has $1/[D(n+1)]\\le s_n-an\\le 1/(Dn+1/2)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof",
+      "toolchain": null,
+      "version": 1,
+      "work": "bosma-dekking-steiner-conjecture-20"
+    }
+  ]
+}

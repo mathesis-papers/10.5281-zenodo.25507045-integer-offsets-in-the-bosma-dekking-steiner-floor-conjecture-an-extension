@@ -1,0 +1,23 @@
+{
+  "id": "bosma-dekking-steiner-conjecture-20",
+  "revision": 1,
+  "problem_ids": [
+    "bosma-dekking-steiner-conjecture-20"
+  ],
+  "topic": "Floors of continued-fraction tails with metallic-mean slopes",
+  "title": "Integer offsets in the Bosma–Dekking–Steiner floor conjecture: An extension of Zixuan He's proof",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Zixuan He's proof (4 December 2026, DataCite description for doi:10.5281/zenodo.24807397) of the Bosma–Dekking–Steiner floor conjecture (Integers 18A, A4, §5, p. 8, final paragraph) from partial denominators un−1 to un+v by a quadratic norm estimate. For integers u ≥ 1 and v ≥ −u, the positive tails with numerators n² have the Beatty floors proposed by Fokkink and Joshi at every index exactly when v ≤ 0. For integers v ≥ 1 the first floor already fails. We also extend the lower Wythoff formula of Fokkink and Joshi to every metallic mean.",
+  "summary": "Zixuan He first proved the Bosma–Dekking–Steiner floor formula for v = −1 on 4 December 2026. We give an alternative proof, classify the integer offsets v ≥ −u, bound truncation errors and extend Fokkink and Joshi’s lower Wythoff formula. Lean covers the original case with convergence and eventual floor agreement, and the counterexample at (2,1).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/dd1a29b7377d3058d0736069dd1a604b28d1a6a5/D5/S1/Recurrence/Asymptotic/BosmaConjecture20.lean"
+}
